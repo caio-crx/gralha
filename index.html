@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GRALHA · Agência de publicidade</title>
+<meta name="description" content="GRALHA é uma agência de publicidade em São Paulo. Planejamento, criação e mídia para marcas que têm o que dizer. A gente faz barulho.">
+<meta name="theme-color" content="#F8520B">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GRALHA · Agência de publicidade">
+<meta property="og:description" content="Planejamento, criação e mídia para marcas que têm o que dizer.">
+<meta property="og:image" content="assets/icons/og-image.png">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icons/favicon.ico" sizes="any">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>
+  /* Liga o modo animado cedo (evita piscar). Se o JS falhar, o conteúdo volta a aparecer em 4 s. */
+  (function (d) {
+    /* manifest e preload de fonte só quando servido por http(s); aberto como arquivo, o navegador bloqueia */
+    if (/^https?:$/.test(location.protocol)) {
+      var m = d.createElement('link'); m.rel = 'manifest'; m.href = 'site.webmanifest'; d.head.appendChild(m);
+      var f = d.createElement('link'); f.rel = 'preload'; f.as = 'font'; f.type = 'font/woff2'; f.crossOrigin = 'anonymous';
+      f.href = 'assets/fonts/dmsans-var.woff2'; d.head.appendChild(f);
+    }
+    if (window.matchMedia && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      d.documentElement.classList.add('motion');
+      setTimeout(function () { if (!window.__gralha) d.documentElement.classList.remove('motion'); }, 4000);
+    }
+  })(document);
+</script>
+</head>
+<body>
+
+<!-- Desenhos da marca, reaproveitados com <use>. Geometria copiada dos SVGs oficiais (01-Logos). -->
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="simbolo" viewBox="0 0 151.87 93.08">
+    <path fill-rule="evenodd" d="M0,0H42.885A26.41,26.41,0,0,1,63.116,9.434L80.104,29.68A35.341,35.341,0,0,1,52.511,42.94A35.341,35.341,0,0,1,25.438,30.316ZM151.864,29.846A26.41,26.41,0,0,0,134.589,39.114L98.323,82.335A30.08,30.08,0,0,1,75.28,93.08H35.967L89.175,29.669L64.28,0H120.739A13.04,13.04,0,0,1,130.729,4.658ZM131.22,20.9A5.25,5.25,0,1,0,120.72,20.9A5.25,5.25,0,1,0,131.22,20.9Z"/>
+  </symbol>
+  <symbol id="logotipo" viewBox="0 0 991 100">
+    <path d="M108.14,11.7A50,50,0,0,0,76,0H50A50,50,0,0,0,50,100H76A50,50,0,0,0,125.18,41H83.55L68.45,59H106.71A32,32,0,0,1,76,82H50A32,32,0,0,1,50,18H76A32,32,0,0,1,96.57,25.49Z"/>
+    <path transform="translate(188 0)" d="M0,0H84.5A29.5,29.5,0,0,1,84.5,59H79.6L114,100H90.5L56.1,59H18V100H0ZM18,18V41H84.5A11.5,11.5,0,0,0,84.5,18Z"/>
+    <path transform="translate(344 0)" d="M0,100L62,0H80L142,100H120.82L71,19.64L21.18,100Z"/>
+    <path transform="translate(536 0)" d="M0,0H18V82H97V100H0Z"/>
+    <path transform="translate(685 0)" d="M0,0H18V41H96V0H114V100H96V59H18V100H0Z"/>
+    <path transform="translate(849 0)" d="M0,100L62,0H80L142,100H120.82L71,19.64L21.18,100Z"/>
+  </symbol>
+  <!-- seta a 50°: sobe 23,8 para cada 20 de corrida -->
+  <symbol id="seta" viewBox="0 0 24 24">
+    <path d="M4 22 L18.3 4.9 M8.6 4.9 H18.3 V16.4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/>
+  </symbol>
+</svg>
+
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <a class="topo__marca" href="#inicio" aria-label="GRALHA, voltar ao início">
+    <svg class="assinatura" viewBox="0 0 561.229 93.08" aria-hidden="true" focusable="false">
+      <use href="#simbolo" class="assinatura__simbolo" width="151.87" height="93.08"/>
+      <use href="#logotipo" x="178.28" y="29.68" width="382.55" height="38.6"/>
+    </svg>
+  </a>
+  <nav class="topo__nav" aria-label="Principal">
+    <ul>
+      <li><a href="#pensamento">Pensamento</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#trabalhos">Trabalhos</a></li>
+      <li><a href="#agencia">Agência</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+  <a class="botao botao--contorno topo__cta" href="#contato">Fale com a gente</a>
+  <button class="topo__menu" type="button" aria-expanded="false" aria-controls="menu">
+    <span class="topo__menu-texto">Menu</span>
+  </button>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Menu">
+    <ol>
+      <li><a href="#pensamento"><span class="menu__num">01</span><span class="menu__palavra">Pensamento</span></a></li>
+      <li><a href="#servicos"><span class="menu__num">02</span><span class="menu__palavra">Serviços</span></a></li>
+      <li><a href="#trabalhos"><span class="menu__num">03</span><span class="menu__palavra">Trabalhos</span></a></li>
+      <li><a href="#agencia"><span class="menu__num">04</span><span class="menu__palavra">Agência</span></a></li>
+      <li><a href="#contato"><span class="menu__num">05</span><span class="menu__palavra">Contato</span></a></li>
+    </ol>
+  </nav>
+  <div class="menu__rodape">
+    <a class="botao botao--preto" href="#contato">Fale com a gente</a>
+    <p>contato@gralha.com.br<br>São Paulo, SP</p>
+  </div>
+</div>
+
+<main id="conteudo">
+
+  <!-- ABERTURA · match cut: o símbolo fica, o mundo troca em volta -->
+  <section class="abertura" id="inicio" data-fundo="laranja" aria-labelledby="abertura-titulo">
+    <div class="abertura__fotos" aria-hidden="true">
+      <img data-luz="6899aabcccdddbbd89a9bbccdddcbdcb8abcb9b9d98dccaa9accb9799ccbbbcebbbca9a796b7dffebccba975699fffd5bbbb896679ccff8299abdda879deff84acc8decb73bcee93ca28779dac9fef7157362377bbbedf719552223877dadf7252103335656c9d32221012225477471011101100265732000101000004243200" src="assets/img/foto-gralhas-1800.webp" srcset="assets/img/foto-gralhas-900.webp 900w, assets/img/foto-gralhas-1800.webp 1800w" sizes="100vw" width="1800" height="1005" alt="" fetchpriority="high">
+      <img data-luz="27fffcd8898a868937efeab88854845336dfdcb76863948835cdcba667749342349aba8347647275237a7784466252322347456544232132235956555544221123544454546354222374444464644221128545444543344422782656435456561289596674757632238a689976644453137b5ba764546432259a688975655532" src="assets/img/foto-multidao-1800.webp" srcset="assets/img/foto-multidao-900.webp 900w, assets/img/foto-multidao-1800.webp 1800w" sizes="100vw" width="1800" height="1004" alt="">
+      <img data-luz="6777789aa9a988917787789999a989a2788868dbaba989a2889867edeedcb9a2778888dddceeea92798888c8aaeeea92789889938bdee9a2888889988adeea929888958bd938eaa28788736cda13799267775149dd10115368753235cd71400188442124addbc400973311228ddcb730443312316ccba7412222157128baa541" src="assets/img/foto-lambe-1800.webp" srcset="assets/img/foto-lambe-900.webp 900w, assets/img/foto-lambe-1800.webp 1800w" sizes="100vw" width="1800" height="1004" alt="">
+      <img data-luz="000bb448765dcbbb000cf854454dcccb000bfa63356acdcc002cfb87674cecca0029bc9cc726ddcb01220bacd962ddcb21210baba971cccc42111b8d4651dcbc32812a7955634bcb0031279372524aca00001881332027ab000005a20410159a000002601200038a000001200510289a00000130141038aa0000003013003789" src="assets/img/foto-criacao-1800.webp" srcset="assets/img/foto-criacao-900.webp 900w, assets/img/foto-criacao-1800.webp 1800w" sizes="100vw" width="1800" height="1005" alt="">
+      <img data-luz="246476645655478924159a66cded6eed6626ce88feee7fff8847cd89eeee8eff84674889eeed7edd92446764ccbb3cdc52628424886828ab244354225569184543313656322b273154135435512822511205887b895621541356a8acaa57202715996aa9baa83106667598a8a8ac9104112468a8aabed7011001123599749a10" src="assets/img/foto-equipe-1800.webp" srcset="assets/img/foto-equipe-900.webp 900w, assets/img/foto-equipe-1800.webp 1800w" sizes="100vw" width="1800" height="1005" alt="">
+    </div>
+
+    <button class="abertura__simbolo" type="button" aria-label="Repetir a abertura">
+      <svg viewBox="0 0 151.87 93.08" aria-hidden="true" focusable="false"><use href="#simbolo"/></svg>
+    </button>
+
+    <div class="abertura__texto">
+      <h1 class="titulo titulo--mega" id="abertura-titulo">
+        <span class="linha"><span class="palavra">A</span> <span class="palavra">gente</span></span>
+        <span class="linha"><span class="palavra">faz</span> <span class="palavra">barulho.</span></span>
+      </h1>
+      <div class="abertura__pe">
+        <p class="abertura__lead">Agência de publicidade em São Paulo. Planejamento, criação e mídia para marcas que têm o que dizer.</p>
+        <div class="abertura__acoes">
+          <a class="botao botao--cheio" href="#contato">Fale com a gente</a>
+          <a class="link-seta" href="#trabalhos">Ver trabalhos <svg aria-hidden="true"><use href="#seta"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PENSAMENTO -->
+  <section class="pensamento" id="pensamento" data-fundo="off" aria-labelledby="pensamento-titulo">
+    <div class="moldura">
+      <p class="rotulo">Pensamento</p>
+      <h2 class="titulo titulo--g" id="pensamento-titulo" data-bate>
+        <span class="linha"><span>Gralha é o pássaro</span></span>
+        <span class="linha"><span>que todo mundo</span></span>
+        <span class="linha"><span>escuta antes de ver.</span></span>
+      </h2>
+
+      <div class="pensamento__grade">
+        <div class="pensamento__texto">
+          <p>A agência pegou esse comportamento emprestado: chegar com voz própria, provocar e deixar ideia na cabeça das pessoas.</p>
+          <p class="citacao"><span>Barulho, aqui, não é volume.</span> É ter o que dizer e dizer de um jeito que ninguém confunde.</p>
+        </div>
+
+        <div class="pilares">
+          <h3 class="rotulo">Três pilares</h3>
+          <dl>
+            <div class="pilar" data-bate-item>
+              <dt>Expressão</dt>
+              <dd>Voz própria, sem pedir licença.</dd>
+            </div>
+            <div class="pilar" data-bate-item>
+              <dt>Movimento</dt>
+              <dd>Não fica parada: acompanha o que muda e se adapta rápido.</dd>
+            </div>
+            <div class="pilar" data-bate-item>
+              <dt>Inteligência</dt>
+              <dd>Toda provocação tem um motivo.</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TARJA sobre foto P&B -->
+  <section class="tarja-secao" data-fundo="foto" aria-label="Ninguém lembra de quem ficou quieto.">
+    <img data-luz="27fffcd8898a868937efeab88854845336dfdcb76863948835cdcba667749342349aba8347647275237a7784466252322347456544232132235956555544221123544454546354222374444464644221128545444543344422782656435456561289596674757632238a689976644453137b5ba764546432259a688975655532" class="tarja-secao__foto" src="assets/img/foto-multidao-1800.webp" srcset="assets/img/foto-multidao-900.webp 900w, assets/img/foto-multidao-1800.webp 1800w" sizes="100vw" width="1800" height="1004" loading="lazy" decoding="async" alt="Multidão atravessando uma avenida no centro de São Paulo, em preto e branco.">
+    <p class="tarja" data-tarja data-topo="laranja"><span>Ninguém lembra de quem ficou quieto.</span></p>
+  </section>
+
+  <!-- O QUE A GENTE FAZ -->
+  <section class="servicos" id="servicos" data-fundo="laranja" aria-labelledby="servicos-titulo">
+    <div class="moldura">
+      <div class="servicos__cabeca">
+        <p class="rotulo">O que a gente faz</p>
+        <h2 class="titulo titulo--g" id="servicos-titulo" data-bate>
+          <span class="linha"><span>Menos ruído.</span></span>
+          <span class="linha"><span>Mais impacto.</span></span>
+        </h2>
+      </div>
+
+      <ol class="servicos__lista">
+        <li class="servico" data-bate-item>
+          <h3 class="servico__nome">Planejamento</h3>
+          <div class="servico__corpo">
+            <p>Antes de fazer barulho, a gente descobre o que vale a pena dizer, para quem e onde.</p>
+            <ul>
+              <li>Posicionamento de marca</li>
+              <li>Pesquisa e diagnóstico</li>
+              <li>Plano de comunicação</li>
+            </ul>
+          </div>
+        </li>
+        <li class="servico" data-bate-item>
+          <h3 class="servico__nome">Criação</h3>
+          <div class="servico__corpo">
+            <p>Campanha, filme, rede social e identidade falando com a mesma voz, da rua ao bolso.</p>
+            <ul>
+              <li>Campanhas publicitárias</li>
+              <li>Filme, áudio e redes sociais</li>
+              <li>Identidade visual e direção de arte</li>
+            </ul>
+          </div>
+        </li>
+        <li class="servico" data-bate-item>
+          <h3 class="servico__nome">Mídia</h3>
+          <div class="servico__corpo">
+            <p>A mensagem certa no lugar e na hora em que as pessoas estão prestando atenção.</p>
+            <ul>
+              <li>Planejamento e compra de mídia</li>
+              <li>Mídia exterior, digital e redes</li>
+              <li>Acompanhamento de resultados</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- TRABALHOS · case em destaque (Giraffas) + trilho da campanha GRALHA, preso ao scroll no desktop -->
+  <section class="trabalhos" id="trabalhos" data-fundo="preto" aria-labelledby="trabalhos-titulo">
+    <div class="moldura trabalhos__cabeca">
+      <p class="rotulo">Trabalhos</p>
+      <h2 class="titulo titulo--g" id="trabalhos-titulo" data-bate>
+        <span class="linha"><span>Não é sobre aparecer.</span></span>
+        <span class="linha laranja"><span>É sobre marcar.</span></span>
+      </h2>
+    </div>
+
+    <!-- CASE EM DESTAQUE: Giraffas (trabalho real; textos tirados do brandbook) -->
+    <article class="case moldura" aria-labelledby="case-giraffas">
+      <header class="case__cabeca">
+        <p class="rotulo">Case em destaque</p>
+        <h3 class="case__nome" id="case-giraffas" data-bate><span class="linha"><span>Giraffas</span></span></h3>
+      </header>
+      <figure class="case__capa" data-cursor="Ver case">
+        <img data-luz="344567899765543345578acddc9855434578756644453353564744ab56541144447bc679558c96335578a977cdb9755478567589bb9765566b9546878785575447ba97676656564334679b7756654432444334895443344344343455555544434543335543333554333333674533454431144555474234453318559779621796" src="assets/img/giraffas/ooh-se-2400.webp" srcset="assets/img/giraffas/ooh-se-1200.webp 1200w, assets/img/giraffas/ooh-se-2400.webp 2400w" sizes="(min-width: 1760px) 1632px, 92vw" width="2400" height="1600" loading="lazy" decoding="async" alt="Estação Sé do metrô com o anel do teto e uma coluna adesivados em amarelo e marrom: O Giraffas voltou a ser Giraffas, e os mascotes Gi e Raffa.">
+        <figcaption>Metrô Sé, São Paulo</figcaption>
+      </figure>
+      <div class="case__corpo">
+        <div class="case__info">
+          <p class="case__frase">O Giraffas voltou a ser Giraffas.</p>
+          <p class="case__texto">Rebranding e campanha de lançamento. Logo redesenhado, dois mascotes novos, Gi e Raffa, e uma padronagem feita das manchas da girafa. Do metrô à bandeja, a marca volta a ser lúdica, próxima, espontânea e expressiva.</p>
+          <ul class="case__tags" aria-label="Entregas">
+            <li>Rebranding</li>
+            <li>Campanha</li>
+            <li>OOH</li>
+          </ul>
+          <button class="botao botao--cheio case__abrir" type="button" aria-haspopup="dialog" aria-controls="detalhe-giraffas">Ver o case completo</button>
+        </div>
+        <div class="case__mosaico" data-cursor="Ver case">
+          <img data-luz="bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb88878888bccccbbba9889a99ccbccccb9888abccccabcbcb9999bcccddb9cccbbbbbbcbcdddaccdbaaaaccabdddcccdbaaabccbceebdacdbaaabcbcddecaacdbbbbbcbdbbddb6cebbbbbccad9ccc6bebaab98a7e9bad9aebaaba89cd9a7cddebccb87a677789cddbbbba965bb6eeedd" src="assets/img/giraffas/papel-bandeja-960.webp" srcset="assets/img/giraffas/papel-bandeja-960.webp 960w, assets/img/giraffas/papel-bandeja-1920.webp 1920w" sizes="(min-width: 960px) 38vw, 60vw" width="1920" height="1080" loading="lazy" decoding="async" alt="Papel de bandeja amarelo: Tem gente nova na área! Conheça Gi e Raffa.">
+          <img data-luz="bbbbbbbbaaa9898abbbbbbb865555a6599aaa999855899aa987a9a9987abbb8aaaaa8798879bba9babbb979a899a8596a878a8544677778a786899aaa74444abb955445b744444abb9446558b74444abb944baa9ba9b44abb9444555545444abba445666666544abbba7666666667abbbbbbbccccccbbbbbbbbbbbbbbbbbbbbb" src="assets/img/giraffas/elevador-1-580.webp" width="580" height="1450" loading="lazy" decoding="async" alt="Tela de elevador: Gi e Raffa chegaram com tudo.">
+          <img data-luz="86777a7a99444444a966689987444444457888754444444444444448744444444448786677888447bbbbbcccccbbbbbbbbccccbcccccccbb9abb9756767aabbb99889755555556888ba6674545556898eedddddcccccccdeffdcbcbbabaaadfffffddedcdabbceffeda99bcc987889defeedddddcbbcdeefffffffccddffffff" src="assets/img/giraffas/elevador-2-734.webp" width="734" height="1836" loading="lazy" decoding="async" alt="Tela de elevador: Gi, 100% fome. Raffa, 100% alegria. 100% comida de verdade.">
+        </div>
+      </div>
+    </article>
+
+    <div class="trabalhos__palco">
+      <div class="trabalhos__intro">
+        <p class="rotulo">GRALHA</p>
+        <h3 class="trabalhos__subtitulo">Campanha de lançamento</h3>
+        <p class="trabalhos__nota">A campanha da própria GRALHA. Da rua ao bolso, a mesma voz.</p>
+      </div>
+      <div class="trabalhos__trilho" tabindex="0" aria-label="Peças da campanha de lançamento. Role para ver todas.">
+        <figure class="peca peca--larga">
+          <div class="peca__img"><img data-luz="77777777777777778888887777777788888888888888888799998888888888889999877777788889aa998aa987788999aaaa977777789999aaaa777765689aa9bbba444678899a96bbb9554799875846bbb9466889844446bbb735444544446799a5365345433334544323233233233343222222222222233333323333322211" src="assets/img/outdoor-1800.webp" srcset="assets/img/outdoor-900.webp 900w, assets/img/outdoor-1800.webp 1800w" sizes="(min-width: 900px) 62vw, 86vw" width="1800" height="1004" loading="lazy" decoding="async" alt="Outdoor laranja no alto de um prédio com a frase Ninguém lembra de quem ficou quieto."></div>
+          <figcaption><strong>Outdoor</strong> <span>Mídia exterior, 9 × 3 m</span></figcaption>
+        </figure>
+        <figure class="peca">
+          <div class="peca__img"><img data-luz="1112222333221111122752222221111122244322222211111123752334341111112268321244132323535645324633474564694213673114335468400367222284435730034631234354474112332123337846311232222312474331123222241247432222422224123722222221111211163345533211121137535bb6331111" src="assets/img/onibus-1800.webp" srcset="assets/img/onibus-900.webp 900w, assets/img/onibus-1800.webp 1800w" sizes="(min-width: 900px) 48vw, 86vw" width="1800" height="1004" loading="lazy" decoding="async" alt="Abrigo de ônibus à noite com cartaz iluminado: Tem coisa que precisa ser ouvida."></div>
+          <figcaption><strong>Abrigo de ônibus</strong> <span>Backlight noturno</span></figcaption>
+        </figure>
+        <figure class="peca peca--larga">
+          <div class="peca__img"><img data-luz="89aceedeeeeaa7977758eddeeed997888768cc9eee889688aaabbbbbccabaaa5b8b99cacbcbbbab699966b6b9b6898b7a68888aa6a9988b3bbbbbbccbbabbbb3babbbbbbbb6bbbb5a9999999995bbbb7aa9aaaa9aa5bbbb7babbbbbbcb6bbbb9aaaaa999a979aaa98899999998889999a9aaaaabba9aaa985666677777666776" src="assets/img/tapume-1800.webp" srcset="assets/img/tapume-900.webp 900w, assets/img/tapume-1800.webp 1800w" sizes="(min-width: 900px) 62vw, 86vw" width="1800" height="1004" loading="lazy" decoding="async" alt="Tapume de obra com o logotipo GRALHA enorme e a frase A gente faz barulho, com uma pessoa passando."></div>
+          <figcaption><strong>Tapume de obra</strong> <span>Em obra: a nova casa da GRALHA</span></figcaption>
+        </figure>
+        <figure class="peca">
+          <div class="peca__img"><img data-luz="999aaa9823444389999aa98a73444374a99aaa8a97444352a999aa788a656552a995564314878542a984565514998433b9956741047ba523a9a445411589b623a997774114bbca22a997774114ccca229995773114ccc9219986774115ccc83288899aa99aa996327767888889a88522998aabaaabba98787799988aaaaaaaaa" src="assets/img/lambe-1800.webp" srcset="assets/img/lambe-900.webp 900w, assets/img/lambe-1800.webp 1800w" sizes="(min-width: 900px) 48vw, 86vw" width="1800" height="1004" loading="lazy" decoding="async" alt="Série de três lambe-lambes colados num muro de concreto."></div>
+          <figcaption><strong>Lambe-lambe</strong> <span>Série de três</span></figcaption>
+        </figure>
+        <figure class="peca">
+          <div class="peca__img"><img data-luz="0010111111223556001011111223455500101134342344541111112105334443011111321723343211111241164233321111114456523322111112679772222111111267867222111111125786732211111122646654221112222252674221111122225486212111112222224311111111222222220011112222222222001111" src="assets/img/celular-1800.webp" srcset="assets/img/celular-900.webp 900w, assets/img/celular-1800.webp 1800w" sizes="(min-width: 900px) 48vw, 86vw" width="1800" height="1004" loading="lazy" decoding="async" alt="Mão segurando celular com o perfil da GRALHA nas redes sociais."></div>
+          <figcaption><strong>Redes sociais</strong> <span>Perfil e grade de posts</span></figcaption>
+        </figure>
+        <figure class="peca peca--larga">
+          <div class="peca__img"><img data-luz="43444444444555554444444444445555444444444445555544445556654445554366679cdc3313353353569ccc2423343354568229246434336534992b244334336512876c2113343366438ccc2003343366628ccc2003343366508cdc2103333322323444212232332121223433432233333334444442223334433444442222" src="assets/img/livro-1800.webp" srcset="assets/img/livro-900.webp 900w, assets/img/livro-1800.webp 1800w" sizes="(min-width: 900px) 62vw, 86vw" width="1800" height="1004" loading="lazy" decoding="async" alt="Caderno de campanha e manual da marca abertos sobre uma mesa cinza."></div>
+          <figcaption><strong>Editorial</strong> <span>Manual Alto e bom som. e caderno de campanha</span></figcaption>
+        </figure>
+        <figure class="peca">
+          <div class="peca__img"><img data-luz="11111111111111121111111139411112111111119b91112211134222ba81112212248522ac931122223838453dd812223229447667912222333377766534252233377755664429323337776666632222333377666666222233335766666322223333366666222112433333666222211143333345222211114333332222221111" src="assets/img/merch-1800.webp" srcset="assets/img/merch-900.webp 900w, assets/img/merch-1800.webp 1800w" sizes="(min-width: 900px) 48vw, 86vw" width="1800" height="1004" loading="lazy" decoding="async" alt="Sacola laranja, boné branco e adesivos com o símbolo da GRALHA."></div>
+          <figcaption><strong>Produtos</strong> <span>Sacola, boné e adesivos</span></figcaption>
+        </figure>
+        <figure class="peca peca--larga">
+          <div class="peca__img"><img data-luz="445556677899aaba4446677788899999344788899aaabbba5458899aabbcccdd47699aabbcccddec487a89bccccddeec598a8799abaceeed5bab9abccccdedbd6babbcccdddded7c6b9bbcccdddcec3c5a6bcccddddceb3c497bbccdddcced6c4762222bddcced7c46422229bbbbdaba46545569aaaacacc455667799aaacbbc" src="assets/img/recepcao-1800.webp" srcset="assets/img/recepcao-900.webp 900w, assets/img/recepcao-1800.webp 1800w" sizes="(min-width: 900px) 62vw, 86vw" width="1800" height="1004" loading="lazy" decoding="async" alt="Parede branca da recepção com a assinatura GRALHA e uma pessoa passando."></div>
+          <figcaption><strong>Ambiente</strong> <span>Parede da recepção</span></figcaption>
+        </figure>
+        <figure class="peca">
+          <div class="peca__img"><img data-luz="cea8345665443322cea8346676654322cea9356688987511cea9345678976521bda939aaa9776621bda93ccbb7887442bcb93a8996689442bcb9398ab7722111aaa82cddc99111117b732a9669821211b636585436933321a317533333332211a313688888832221953433333332222186444565555222111111111111111100" src="assets/img/notebook-1800.webp" srcset="assets/img/notebook-900.webp 900w, assets/img/notebook-1800.webp 1800w" sizes="(min-width: 900px) 48vw, 86vw" width="1800" height="1004" loading="lazy" decoding="async" alt="Notebook numa mesa mostrando o site institucional da GRALHA."></div>
+          <figcaption><strong>Site institucional</strong> <span>Este aqui</span></figcaption>
+        </figure>
+      </div>
+      <div class="trabalhos__barra" aria-hidden="true"><span></span></div>
+    </div>
+  </section>
+
+  <!-- ECO · o letreiro se repete e some -->
+  <section class="eco" data-fundo="laranja" aria-labelledby="eco-titulo">
+    <div class="eco__palco">
+      <div class="eco__linhas" aria-hidden="true">
+        <svg class="eco__linha" viewBox="0 0 991 100"><use href="#logotipo"/></svg>
+        <svg class="eco__linha" viewBox="0 0 991 100"><use href="#logotipo"/></svg>
+        <svg class="eco__linha" viewBox="0 0 991 100"><use href="#logotipo"/></svg>
+        <svg class="eco__linha" viewBox="0 0 991 100"><use href="#logotipo"/></svg>
+        <svg class="eco__linha" viewBox="0 0 991 100"><use href="#logotipo"/></svg>
+        <svg class="eco__linha" viewBox="0 0 991 100"><use href="#logotipo"/></svg>
+      </div>
+      <h2 class="eco__frase titulo titulo--g" id="eco-titulo">Ideias que não ficam quietas.</h2>
+    </div>
+  </section>
+
+  <!-- FILME -->
+  <section class="filme" id="filme" data-fundo="preto" aria-labelledby="filme-titulo">
+    <div class="moldura">
+      <div class="filme__cabeca">
+        <p class="rotulo">Filme manifesto</p>
+        <h2 class="titulo titulo--g" id="filme-titulo" data-bate>
+          <span class="linha"><span>Tem coisa que precisa</span></span>
+          <span class="linha laranja"><span>ser ouvida.</span></span>
+        </h2>
+      </div>
+      <div class="filme__tela" data-cursor="Assistir" data-cursor-tom="off">
+        <video class="filme__video" src="assets/video/gralha-manifesto-720.mp4" poster="assets/video/gralha-manifesto-poster.webp" muted loop playsinline preload="none" width="1280" height="720" aria-label="Filme manifesto da GRALHA"></video>
+      </div>
+      <div class="filme__pe">
+        <div class="filme__controles">
+          <button class="botao botao--cheio filme__play" type="button">Assistir</button>
+          <button class="botao botao--contorno filme__som" type="button">Ligar som</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AGÊNCIA -->
+  <!-- FAIXA: frases da marca correndo; a velocidade e o sentido seguem o scroll -->
+  <section class="faixa" data-fundo="laranja" aria-label="A gente faz barulho. Ideias que não ficam quietas. Quem tem voz, aparece. Ninguém lembra de quem ficou quieto.">
+    <div class="faixa__trilho" aria-hidden="true">
+      <div class="faixa__grupo"><span class="faixa__frase">A gente faz barulho</span><svg class="faixa__simbolo" viewBox="0 0 151.87 93.08"><use href="#simbolo"/></svg><span class="faixa__frase">Ideias que não ficam quietas</span><svg class="faixa__simbolo" viewBox="0 0 151.87 93.08"><use href="#simbolo"/></svg><span class="faixa__frase">Quem tem voz, aparece</span><svg class="faixa__simbolo" viewBox="0 0 151.87 93.08"><use href="#simbolo"/></svg><span class="faixa__frase">Ninguém lembra de quem ficou quieto</span><svg class="faixa__simbolo" viewBox="0 0 151.87 93.08"><use href="#simbolo"/></svg></div>
+      <div class="faixa__grupo"><span class="faixa__frase">A gente faz barulho</span><svg class="faixa__simbolo" viewBox="0 0 151.87 93.08"><use href="#simbolo"/></svg><span class="faixa__frase">Ideias que não ficam quietas</span><svg class="faixa__simbolo" viewBox="0 0 151.87 93.08"><use href="#simbolo"/></svg><span class="faixa__frase">Quem tem voz, aparece</span><svg class="faixa__simbolo" viewBox="0 0 151.87 93.08"><use href="#simbolo"/></svg><span class="faixa__frase">Ninguém lembra de quem ficou quieto</span><svg class="faixa__simbolo" viewBox="0 0 151.87 93.08"><use href="#simbolo"/></svg></div>
+    </div>
+  </section>
+
+  <section class="agencia" id="agencia" data-fundo="off" aria-labelledby="agencia-titulo">
+    <div class="moldura">
+      <p class="rotulo">Agência</p>
+      <h2 class="titulo titulo--g" id="agencia-titulo" data-bate>
+        <span class="linha"><span>A gente trabalha</span></span>
+        <span class="linha"><span>na mesma mesa,</span></span>
+        <span class="linha"><span>do briefing à rua.</span></span>
+      </h2>
+
+      <div class="agencia__foto">
+        <img data-luz="246476645655478924159a66cded6eed6626ce88feee7fff8847cd89eeee8eff84674889eeed7edd92446764ccbb3cdc52628424886828ab244354225569184543313656322b273154135435512822511205887b895621541356a8acaa57202715996aa9baa83106667598a8a8ac9104112468a8aabed7011001123599749a10" src="assets/img/foto-equipe-1800.webp" srcset="assets/img/foto-equipe-900.webp 900w, assets/img/foto-equipe-1800.webp 1800w" sizes="(min-width: 900px) 92vw, 100vw" width="1800" height="1005" loading="lazy" decoding="async" alt="Gente rindo em volta de uma mesa cheia de papéis e fotos, em preto e branco.">
+        <p class="tarja tarja--canto" data-tarja data-topo="laranja"><span>Quem tem voz, aparece.</span></p>
+      </div>
+
+      <div class="agencia__grade">
+        <div class="agencia__texto">
+          <p>Planejamento, criação, mídia e atendimento entram juntos no projeto desde o primeiro dia. Ninguém pega o bonde andando, e ninguém some depois da entrega.</p>
+          <p class="agencia__voz">A gente fala curto, afirma e tem humor.</p>
+        </div>
+      </div>
+
+      <!-- EQUIPE: os quatro sócios (só nome e cargo; a frase fala da área, não da pessoa) -->
+      <div class="equipe" aria-labelledby="equipe-titulo">
+        <div class="equipe__cabeca">
+          <p class="rotulo">Equipe</p>
+          <h3 class="equipe__titulo" id="equipe-titulo" data-bate><span class="linha"><span>Quatro sócios,</span></span><span class="linha"><span>uma mesa.</span></span></h3>
+        </div>
+        <ul class="equipe__lista">
+          <li class="pessoa" data-bate-item>
+            <div class="pessoa__foto">
+              <img data-luz="bbcddeeeeeeddcbbbcddeb7657ceddcbbcdc30000009ddcccdd60259a6108ddccde539accb725ddccde2887ba7854edccde4a65a95697edccde8ccb98bcbaedccdebbb8889bbcedccdddba6996abdddccdded8abbb9cedccccdd57577675ddccbc9318655750269b610001578500000100000000100000000000000000000000" src="assets/img/equipe/caio-480.webp" srcset="assets/img/equipe/caio-480.webp 480w, assets/img/equipe/caio-960.webp 960w" sizes="(min-width: 860px) 23vw, 46vw" width="960" height="1200" loading="lazy" decoding="async" alt="Retrato de Caio Xavier, em preto e branco.">
+              <p class="pessoa__nome"><span>Caio</span> <span>Xavier</span></p>
+            </div>
+            <p class="pessoa__cargo">Diretor de criação</p>
+            <p class="pessoa__area">A ideia que faz barulho e a forma que ela ganha na rua.</p>
+          </li>
+          <li class="pessoa" data-bate-item>
+            <div class="pessoa__foto">
+              <img data-luz="0011100012101100002110000000110001311000000000111120002421211002233238ccca3113106883beeddeb10100ca89effdded40111cdcdfffeeed84101baddededced9b40143beebfaaeeadb20014bedb8afbddc60001300013512bda20049300000003cc3028b5010000115b4128b3210000010832267423000010021" src="assets/img/equipe/isadora-480.webp" srcset="assets/img/equipe/isadora-480.webp 480w, assets/img/equipe/isadora-960.webp 960w" sizes="(min-width: 860px) 23vw, 46vw" width="960" height="1200" loading="lazy" decoding="async" alt="Retrato de Isadora Almeida, em preto e branco.">
+              <p class="pessoa__nome"><span>Isadora</span> <span>Almeida</span></p>
+            </div>
+            <p class="pessoa__cargo">Diretora de atendimento</p>
+            <p class="pessoa__area">A ponte entre o cliente e a mesa. Ninguém fica sem resposta.</p>
+          </li>
+          <li class="pessoa" data-bate-item>
+            <div class="pessoa__foto">
+              <img data-luz="333223224449ba872222311100145664113314762100265522326cdc972016b85544ceddb96205a86425c86b854203878516d97d865504a9a94cfdee97a83698898dfeea66a8499889abee9a9566788788859cdca9737999886646cca7229a997466533411101898875764244440002555422222554100002011332222210000" src="assets/img/equipe/lucas-480.webp" srcset="assets/img/equipe/lucas-480.webp 480w, assets/img/equipe/lucas-960.webp 960w" sizes="(min-width: 860px) 23vw, 46vw" width="960" height="1200" loading="lazy" decoding="async" alt="Retrato de Lucas Soares, em preto e branco.">
+              <p class="pessoa__nome"><span>Lucas</span> <span>Soares</span></p>
+            </div>
+            <p class="pessoa__cargo">Diretor de mídia</p>
+            <p class="pessoa__area">Onde e quando a marca aparece, para não falar sozinha.</p>
+          </li>
+          <li class="pessoa" data-bate-item>
+            <div class="pessoa__foto">
+              <img data-luz="0110001148951365010001239cca516511111238dedc91461112347ceeeda2461122369cefed9236112239abcee9614711215a89ced993881121aeeeeeddc5581122dfffffeea4581123effffffc32581122afffeeb5221500124afffe9232110012237efc43221000012237b221210000012123211111000000111123211000" src="assets/img/equipe/monice-480.webp" srcset="assets/img/equipe/monice-480.webp 480w, assets/img/equipe/monice-960.webp 960w" sizes="(min-width: 860px) 23vw, 46vw" width="960" height="1200" loading="lazy" decoding="async" alt="Retrato de Monice Bronchtein, em preto e branco.">
+              <p class="pessoa__nome"><span>Monice</span> <span>Bronchtein</span></p>
+            </div>
+            <p class="pessoa__cargo">Diretora de planejamento</p>
+            <p class="pessoa__area">Antes de falar, a gente descobre quem precisa ouvir.</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="contato" id="contato" data-fundo="laranja" aria-labelledby="contato-titulo">
+    <div class="moldura">
+      <h2 class="titulo titulo--mega" id="contato-titulo" data-bate>
+        <span class="linha"><span>Fale com</span></span>
+        <span class="linha"><span>a gente.</span></span>
+      </h2>
+
+      <div class="contato__grade">
+        <form class="formulario" novalidate>
+          <div class="campo">
+            <label for="f-nome">Nome</label>
+            <input id="f-nome" name="nome" type="text" autocomplete="name" required>
+            <p class="campo__erro" id="f-nome-erro" hidden>Diga seu nome.</p>
+          </div>
+          <div class="campo">
+            <label for="f-email">E-mail</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required>
+            <p class="campo__erro" id="f-email-erro" hidden>Esse e-mail não parece certo.</p>
+          </div>
+          <div class="campo">
+            <label for="f-empresa">Empresa <span class="campo__opcional">(se tiver)</span></label>
+            <input id="f-empresa" name="empresa" type="text" autocomplete="organization">
+          </div>
+          <div class="campo campo--largo">
+            <label for="f-msg">O que precisa ser ouvido?</label>
+            <textarea id="f-msg" name="mensagem" rows="4" required></textarea>
+            <p class="campo__erro" id="f-msg-erro" hidden>Conte um pouco do projeto.</p>
+          </div>
+          <div class="formulario__pe">
+            <button class="botao botao--preto" type="submit">Enviar</button>
+            <p class="formulario__status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+        <div class="recebido" hidden>
+          <svg class="recebido__passaro" viewBox="0 0 151.87 93.08" aria-hidden="true"><use href="#simbolo"/></svg>
+          <p class="recebido__titulo" tabindex="-1"><span>Recebido.</span> <span>A gente já ouviu.</span></p>
+          <p class="recebido__texto">Este formulário é demonstrativo, então nada saiu daqui de verdade. No site no ar, a mensagem chega na mesa da gente.</p>
+          <button class="botao botao--contorno recebido__outra" type="button">Escrever outra</button>
+        </div>
+
+        <div class="contato__dados">
+          <!-- DADOS FICTÍCIOS: troque pelos reais antes de publicar -->
+          <p class="rotulo">Escreva</p>
+          <p class="contato__linha"><a href="mailto:contato@gralha.com.br">contato@gralha.com.br</a></p>
+          <p class="rotulo">Apareça</p>
+          <p class="contato__linha">São Paulo, SP</p>
+          <p class="rotulo">Siga</p>
+          <p class="contato__linha">@gralha</p>
+          <p class="contato__aviso">Dados de contato fictícios. A GRALHA é uma marca criada para um trabalho de conclusão de curso, e este formulário é demonstrativo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- DETALHE DO CASE GIRAFFAS (abre por cima da página; textos do brandbook) -->
+<dialog class="detalhe" id="detalhe-giraffas" data-fundo="preto" aria-labelledby="detalhe-titulo">
+  <div class="detalhe__topo">
+    <p class="rotulo">Case: Giraffas</p>
+    <button class="botao botao--contorno detalhe__fechar" type="button">Fechar</button>
+  </div>
+  <div class="detalhe__corpo moldura">
+    <header class="detalhe__cabeca">
+      <img class="detalhe__logo" src="assets/img/giraffas/logo-480.webp" width="480" height="437" alt="Logo do Giraffas: as duas girafas sobre o nome Giraffas.">
+      <div>
+        <h2 class="titulo titulo--g" id="detalhe-titulo">O Giraffas voltou a ser Giraffas.</h2>
+        <p class="detalhe__lead">Rebranding e campanha de lançamento. A identidade foi redesenhada para ser expressiva e cheia de vida: os mascotes viraram protagonistas e a marca voltou a ser "gente como a gente", do prato feito ao sorriso no rosto.</p>
+      </div>
+    </header>
+
+    <dl class="detalhe__ficha">
+      <div><dt>Entrega</dt><dd>Rebranding, brandbook e campanha de lançamento</dd></div>
+      <div><dt>Personalidade</dt><dd>Lúdica, próxima, espontânea e expressiva</dd></div>
+      <div><dt>Mascotes</dt><dd>Gi e Raffa</dd></div>
+      <div><dt>Tipografia</dt><dd>D Sari</dd></div>
+      <div><dt>Paleta</dt><dd>
+        <ul class="paleta">
+          <li><span class="paleta__cor" style="background:#DEB035"></span>#DEB035</li>
+          <li><span class="paleta__cor" style="background:#4E412E"></span>#4E412E</li>
+          <li><span class="paleta__cor" style="background:#EFDEAE"></span>#EFDEAE</li>
+          <li><span class="paleta__cor" style="background:#FFFFFF"></span>#FFFFFF</li>
+        </ul>
+      </dd></div>
+      <div><dt>Assinatura</dt><dd>É comida de verdade.</dd></div>
+    </dl>
+
+    <section class="detalhe__bloco" aria-labelledby="det-metro">
+      <h3 class="detalhe__titulo" id="det-metro">Metrô Sé</h3>
+      <div class="detalhe__grade detalhe__grade--2">
+        <figure><img src="assets/img/giraffas/ooh-se-1200.webp" srcset="assets/img/giraffas/ooh-se-1200.webp 1200w, assets/img/giraffas/ooh-se-2400.webp 2400w" sizes="(min-width: 960px) 46vw, 92vw" width="2400" height="1600" loading="lazy" decoding="async" alt="Estação Sé com o anel do teto e a coluna da campanha: Gi e Raffa chegaram com tudo."><figcaption>Anel e coluna: Gi e Raffa chegaram com tudo</figcaption></figure>
+        <figure><img src="assets/img/giraffas/ooh-se-2-1200.webp" srcset="assets/img/giraffas/ooh-se-2-1200.webp 1200w, assets/img/giraffas/ooh-se-2-2400.webp 2400w" sizes="(min-width: 960px) 46vw, 92vw" width="2400" height="1600" loading="lazy" decoding="async" alt="Estação Sé com a coluna em outra versão: Gi, 100% fome. Raffa, 100% alegria. 100% comida de verdade."><figcaption>Coluna: 100% fome, 100% alegria, 100% comida de verdade</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="detalhe__bloco" aria-labelledby="det-loja">
+      <h3 class="detalhe__titulo" id="det-loja">Na loja e no prédio</h3>
+      <div class="detalhe__grade detalhe__grade--loja">
+        <figure class="detalhe__largo"><img src="assets/img/giraffas/papel-bandeja-960.webp" srcset="assets/img/giraffas/papel-bandeja-960.webp 960w, assets/img/giraffas/papel-bandeja-1920.webp 1920w" sizes="(min-width: 960px) 46vw, 92vw" width="1920" height="1080" loading="lazy" decoding="async" alt="Papel de bandeja: Tem gente nova na área! Conheça Gi e Raffa, nossas novas personalidades."><figcaption>Papel de bandeja</figcaption></figure>
+        <figure><img src="assets/img/giraffas/bandeja-800.webp" width="800" height="800" loading="lazy" decoding="async" alt="Bandeja preta com o papel de bandeja da campanha."><figcaption>Bandeja</figcaption></figure>
+        <figure><img src="assets/img/giraffas/elevador-1-580.webp" width="580" height="1450" loading="lazy" decoding="async" alt="Tela de elevador com Gi e Raffa: chegaram com tudo."><figcaption>Tela de elevador</figcaption></figure>
+        <figure><img src="assets/img/giraffas/elevador-2-734.webp" width="734" height="1836" loading="lazy" decoding="async" alt="Tela de elevador: Gi 100% fome, Raffa 100% alegria, 100% comida de verdade."><figcaption>Tela de elevador</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="detalhe__bloco" aria-labelledby="det-marca">
+      <h3 class="detalhe__titulo" id="det-marca">Brandbook</h3>
+      <div class="detalhe__grade detalhe__grade--4">
+        <figure><img src="assets/img/giraffas/bb-capa-550.webp" srcset="assets/img/giraffas/bb-capa-550.webp 550w, assets/img/giraffas/bb-capa-1100.webp 1100w" sizes="(min-width: 960px) 22vw, 45vw" width="1100" height="1561" loading="lazy" decoding="async" alt="Capa do brandbook do Giraffas, amarela com manchas marrons."><figcaption>Capa</figcaption></figure>
+        <figure><img src="assets/img/giraffas/bb-personalidade-550.webp" srcset="assets/img/giraffas/bb-personalidade-550.webp 550w, assets/img/giraffas/bb-personalidade-1100.webp 1100w" sizes="(min-width: 960px) 22vw, 45vw" width="1100" height="1561" loading="lazy" decoding="async" alt="Página de personalidade: lúdica, próxima, espontânea e expressiva, com as duas girafas."><figcaption>Personalidade</figcaption></figure>
+        <figure><img src="assets/img/giraffas/bb-padronagem-550.webp" srcset="assets/img/giraffas/bb-padronagem-550.webp 550w, assets/img/giraffas/bb-padronagem-1100.webp 1100w" sizes="(min-width: 960px) 22vw, 45vw" width="1100" height="1561" loading="lazy" decoding="async" alt="Página da padronagem: pentágonos de cantos arredondados inspirados nas manchas da girafa."><figcaption>Padronagem</figcaption></figure>
+        <figure><img src="assets/img/giraffas/bb-aplicacoes-550.webp" srcset="assets/img/giraffas/bb-aplicacoes-550.webp 550w, assets/img/giraffas/bb-aplicacoes-1100.webp 1100w" sizes="(min-width: 960px) 22vw, 45vw" width="1100" height="1561" loading="lazy" decoding="async" alt="Página de aplicações: fachada da loja, embalagem, sacola e prato com a nova marca."><figcaption>Aplicações</figcaption></figure>
+      </div>
+    </section>
+
+    <p class="detalhe__pe"><button class="botao botao--cheio detalhe__fechar" type="button">Voltar para o site</button></p>
+  </div>
+</dialog>
+
+<footer class="rodape" data-fundo="preto">
+  <div class="moldura rodape__topo">
+    <p class="rodape__slogan">A gente faz barulho.</p>
+    <nav aria-label="Rodapé">
+      <ul>
+        <li><a href="#trabalhos">Trabalhos</a></li>
+        <li><a href="#agencia">Agência</a></li>
+        <li><a href="#pensamento">Pensamento</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+    <div class="rodape__fim">
+      <a class="rodape__subir" href="#inicio">Voltar ao topo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 11l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></a>
+      <p class="rodape__legal">© 2026 GRALHA. Marca fictícia, projeto acadêmico (TCC).</p>
+    </div>
+  </div>
+  <div class="letreiro" aria-hidden="true">
+    <svg viewBox="0 0 991 100"><use href="#logotipo"/></svg>
+  </div>
+</footer>
+
+<script src="assets/vendor/gsap.min.js" defer></script>
+<script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>

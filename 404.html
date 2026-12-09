@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Página não encontrada · GRALHA</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F8520B">
+<link rel="icon" href="assets/icons/favicon.ico" sizes="any">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/site.css">
+<style>
+  /* página 404: mesmo sistema do site, uma tela só */
+  body { background: var(--laranja); }
+  .erro { background: var(--laranja); color: var(--preto); position: relative; min-height: 100vh; min-height: 100svh; display: grid; align-content: space-between; gap: var(--s5);
+    padding: var(--s4) var(--margem) clamp(var(--s4), 6vh, var(--s6)); overflow: hidden; }
+  .erro__marca { display: inline-flex; width: clamp(108px, 8.2vw, 128px); color: var(--preto); }
+  .erro__marca svg { width: 100%; height: auto; fill: currentColor; }
+  /* o 404 ecoa como o letreiro do site: o preto na frente, os ecos descendo atrás */
+  .erro__eco { display: grid; justify-items: start; line-height: .8; user-select: none; }
+  .erro__eco span { grid-area: 1 / 1; font-size: clamp(7rem, 26vw, 24rem); font-weight: 800; letter-spacing: -.06em; }
+  .erro__eco span:nth-child(1) { position: relative; z-index: 3; }
+  .erro__eco span:nth-child(2) { z-index: 2; color: var(--laranja-25k); transform: translateY(.14em); }
+  .erro__eco span:nth-child(3) { z-index: 1; color: color-mix(in srgb, var(--laranja-25k) 45%, var(--laranja)); transform: translateY(.28em); }
+  .erro__pe { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--s4) clamp(var(--s4), 6vw, var(--s8)); align-items: end; }
+  .erro__titulo { font-size: var(--t-g); font-weight: 800; line-height: .92; letter-spacing: -.045em; }
+  .erro__texto { display: grid; gap: var(--s3); justify-items: start; }
+  .erro__passaro { position: absolute; right: var(--margem); top: clamp(var(--s4), 10vh, var(--s7)); width: clamp(9rem, 28vw, 26rem); fill: var(--preto); }
+  .motion .erro__passaro { animation: voa 2.88s steps(1, end) 3; }
+  /* o pássaro some e volta em corte seco, na batida */
+  @keyframes voa { 0%, 66.6% { opacity: 1; } 66.7%, 83.2% { opacity: 0; } 83.3%, 100% { opacity: 1; } }
+  @media (max-width: 760px) { .erro__pe { grid-template-columns: 1fr; } .erro__passaro { width: 44vw; } }
+</style>
+<script>if (window.matchMedia && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');</script>
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="simbolo" viewBox="0 0 151.87 93.08">
+    <path fill-rule="evenodd" d="M0,0H42.885A26.41,26.41,0,0,1,63.116,9.434L80.104,29.68A35.341,35.341,0,0,1,52.511,42.94A35.341,35.341,0,0,1,25.438,30.316ZM151.864,29.846A26.41,26.41,0,0,0,134.589,39.114L98.323,82.335A30.08,30.08,0,0,1,75.28,93.08H35.967L89.175,29.669L64.28,0H120.739A13.04,13.04,0,0,1,130.729,4.658ZM131.22,20.9A5.25,5.25,0,1,0,120.72,20.9A5.25,5.25,0,1,0,131.22,20.9Z"/>
+  </symbol>
+  <symbol id="logotipo" viewBox="0 0 991 100">
+    <path d="M108.14,11.7A50,50,0,0,0,76,0H50A50,50,0,0,0,50,100H76A50,50,0,0,0,125.18,41H83.55L68.45,59H106.71A32,32,0,0,1,76,82H50A32,32,0,0,1,50,18H76A32,32,0,0,1,96.57,25.49Z"/>
+    <path transform="translate(188 0)" d="M0,0H84.5A29.5,29.5,0,0,1,84.5,59H79.6L114,100H90.5L56.1,59H18V100H0ZM18,18V41H84.5A11.5,11.5,0,0,0,84.5,18Z"/>
+    <path transform="translate(344 0)" d="M0,100L62,0H80L142,100H120.82L71,19.64L21.18,100Z"/>
+    <path transform="translate(536 0)" d="M0,0H18V82H97V100H0Z"/>
+    <path transform="translate(685 0)" d="M0,0H18V41H96V0H114V100H96V59H18V100H0Z"/>
+    <path transform="translate(849 0)" d="M0,100L62,0H80L142,100H120.82L71,19.64L21.18,100Z"/>
+  </symbol>
+  <!-- seta a 50°: sobe 23,8 para cada 20 de corrida -->
+  <symbol id="seta" viewBox="0 0 24 24">
+    <path d="M4 22 L18.3 4.9 M8.6 4.9 H18.3 V16.4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/>
+  </symbol>
+</svg>
+<main class="erro" data-fundo="laranja">
+  <a class="erro__marca" href="index.html" aria-label="GRALHA, ir para o início"><svg viewBox="0 0 991 100" aria-hidden="true"><use href="#logotipo"/></svg></a>
+  <svg class="erro__passaro" viewBox="0 0 151.87 93.08" aria-hidden="true"><use href="#simbolo"/></svg>
+  <p class="erro__eco" aria-hidden="true"><span>404</span><span>404</span><span>404</span></p>
+  <div class="erro__pe">
+    <h1 class="erro__titulo">Essa página ficou quieta.</h1>
+    <div class="erro__texto">
+      <p>O endereço não existe ou mudou de lugar. O resto do site continua fazendo barulho.</p>
+      <a class="botao botao--preto" href="index.html">Voltar para o barulho</a>
+    </div>
+  </div>
+</main>
+</body>
+</html>
